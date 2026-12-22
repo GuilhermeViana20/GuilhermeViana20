@@ -25,7 +25,7 @@ status:   🟢 online
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,php,laravel,js,vue,angular,flutter,dart,docker,mysql,git,vscode&theme=dark&perline=13" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=python,django,php,laravel,js,vue,angular,flutter,dart,docker,mysql,postgres,mongodb,firebase,git,vscode&theme=dark&perline=8" alt="Tecnologias" />
 
 </div>
 
