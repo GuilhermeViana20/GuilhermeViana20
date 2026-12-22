@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00E5,50:7B2FF7,100:00F0FF&height=220&section=header&text=GUILHERME%20VIANA&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=700&lines=Inicializando+sistema...;Laravel+%E2%80%A2+Vue.js+%E2%80%A2+Flutter;Apaixonado+por+tecnologia+e+educa%C3%A7%C3%A3o;Ensinar+%2B+aprender+%3D+evoluir" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=700&lines=Inicializando+sistema...;Python+%E2%80%A2+Laravel+%E2%80%A2+Vue.js+%E2%80%A2+Flutter;Apaixonado+por+tecnologia+e+educa%C3%A7%C3%A3o;Ensinar+%2B+aprender+%3D+evoluir" alt="Typing SVG" /></a>
 
 <a href="https://www.linkedin.com/in/guilherme-viana-b6078a190/"><img src="https://img.shields.io/badge/LinkedIn-00F0FF?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="LinkedIn" /></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=GuilhermeViana20&style=for-the-badge&color=FF00E5&labelColor=0D1117&label=VISITAS" alt="Visitas" />
 
@@ -25,7 +25,7 @@ status:   🟢 online
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,vue,flutter,dart,docker,mysql,git&theme=dark&perline=8" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=python,php,laravel,vue,flutter,dart,docker,mysql,git&theme=dark&perline=9" alt="Tecnologias" />
 
 </div>
 
