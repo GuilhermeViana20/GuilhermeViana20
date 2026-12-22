@@ -25,7 +25,9 @@ status:   🟢 online
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,php,laravel,js,vue,angular,flutter,dart,docker,mysql,postgres,mongodb,firebase,git,vscode&theme=dark&perline=8" alt="Tecnologias" />
+<img src="https://skillicons.dev/icons?i=python,django,php,laravel,js,ts,react,vue,angular,flutter,dart,docker,mysql,postgres,mongodb,firebase,git,vscode&theme=dark&perline=9" alt="Tecnologias" />
+
+<img src="https://img.shields.io/badge/React%20Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
 
 </div>
 
