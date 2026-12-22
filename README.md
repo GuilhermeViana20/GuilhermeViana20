@@ -51,8 +51,6 @@ status:   🟢 online
 
 <img src="https://streak-stats.demolab.com?user=GuilhermeViana20&locale=pt_BR&background=0D1117&border=00F0FF&ring=FF00E5&fire=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&border_radius=10" alt="Sequência de contribuições" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GuilhermeViana20&bg_color=0D1117&color=00F0FF&line=FF00E5&point=FFFFFF&area=true&area_color=7B2FF7&title_color=00F0FF&hide_border=false&radius=10&custom_title=Atividade%20recente" width="100%" alt="Gráfico de atividade" />
-
 </div>
 
 <div align="center">
