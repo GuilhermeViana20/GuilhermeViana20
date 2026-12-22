@@ -27,8 +27,6 @@ status:   🟢 online
 
 <img src="https://skillicons.dev/icons?i=python,django,php,laravel,nodejs,js,ts,react,vue,angular,tailwind,bootstrap,flutter,dart,docker,rabbitmq,mysql,postgres,mongodb,firebase,git,vscode&theme=dark&perline=11" alt="Tecnologias" />
 
-<img src="https://img.shields.io/badge/React%20Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-
 </div>
 
 ### `> game --start pacman`
