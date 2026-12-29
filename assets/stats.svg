@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="176" viewBox="0 0 920 176" role="img" aria-label="Estatísticas de GuilhermeViana20">
+  <style>
+    .l { font: 600 13px 'Segoe UI', Arial, sans-serif; fill: #8B949E; text-transform: uppercase; letter-spacing: 1px; }
+    .v { font: 800 34px 'Segoe UI', Arial, sans-serif; letter-spacing: -1px; }
+    .s { font: 500 12px 'Segoe UI', Arial, sans-serif; fill: #8B949E; }
+  </style>
+  <rect width="920" height="176" rx="20" fill="#0D1117"/>
+  <rect x="1" y="1" width="918" height="174" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+  
+    <g transform="translate(24.0 24)">
+      <rect width="206.0" height="128" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <rect x="16" y="16" width="26" height="4" rx="2" fill="#00F0FF"/>
+      <text x="16" y="48" class="l">Contribuições</text>
+      <text x="16" y="84" class="v" fill="#00F0FF">1.150</text>
+      <text x="16" y="104" class="s">últimos 12 meses</text>
+    </g>
+    <g transform="translate(246.0 24)">
+      <rect width="206.0" height="128" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <rect x="16" y="16" width="26" height="4" rx="2" fill="#7B2FF7"/>
+      <text x="16" y="48" class="l">Commits</text>
+      <text x="16" y="84" class="v" fill="#7B2FF7">1.138</text>
+      <text x="16" y="104" class="s">no ano</text>
+    </g>
+    <g transform="translate(468.0 24)">
+      <rect width="206.0" height="128" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <rect x="16" y="16" width="26" height="4" rx="2" fill="#FF00E5"/>
+      <text x="16" y="48" class="l">Pull requests</text>
+      <text x="16" y="84" class="v" fill="#FF00E5">296</text>
+      <text x="16" y="104" class="s">no total</text>
+    </g>
+    <g transform="translate(690.0 24)">
+      <rect width="206.0" height="128" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <rect x="16" y="16" width="26" height="4" rx="2" fill="#3FB950"/>
+      <text x="16" y="48" class="l">Repositórios</text>
+      <text x="16" y="84" class="v" fill="#3FB950">26</text>
+      <text x="16" y="104" class="s">2 estrelas · 2 seguidores</text>
+    </g>
+</svg>
