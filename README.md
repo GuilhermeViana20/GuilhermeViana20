@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Guilherme Viana — Full Stack Developer" />
+<img src="assets/banner.svg" width="100%" alt="Guilherme Viana — Full Stack Developer" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=FF4D4D&center=true&vCenter=true&width=720&height=40&lines=APIs+robustas+%E2%80%A2+Laravel+%26+Python;Interfaces+r%C3%A1pidas+%E2%80%A2+Vue.js;Apps+mobile+%E2%80%A2+Flutter;Ensinar+%2B+aprender+%3D+evoluir" alt="Typing SVG" /></a>
 
