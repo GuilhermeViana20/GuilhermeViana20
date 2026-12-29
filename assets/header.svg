@@ -5,17 +5,17 @@
       <stop offset="1" stop-color="#161B22"/>
     </linearGradient>
     <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#00F0FF"/>
-      <stop offset="0.55" stop-color="#7B2FF7"/>
-      <stop offset="1" stop-color="#FF00E5"/>
+      <stop offset="0" stop-color="#FF4D4D"/>
+      <stop offset="0.55" stop-color="#E5222B"/>
+      <stop offset="1" stop-color="#FF8A4C"/>
     </linearGradient>
     <radialGradient id="blobA" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FF00E5" stop-opacity="0.38"/>
-      <stop offset="1" stop-color="#FF00E5" stop-opacity="0"/>
+      <stop offset="0" stop-color="#E5222B" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#A30F1B" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="blobB" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#00F0FF" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FF4D4D" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FF4D4D" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity="0.08"/>
@@ -53,7 +53,7 @@
     <text class="role" x="72" y="216">Full Stack Developer<tspan fill="#8B949E">  ·  APIs  ·  Web  ·  Mobile</tspan></text>
 
     <g transform="translate(72 246)">
-      <text class="chip" y="14" fill-opacity="0.9">Fortaleza, CE <tspan fill="#8B949E">&#160;//&#160;</tspan> Python · Laravel · Vue · Flutter<tspan class="cur" fill="#00F0FF">&#160;▍</tspan></text>
+      <text class="chip" y="14" fill-opacity="0.9">Fortaleza, CE <tspan fill="#8B949E">&#160;//&#160;</tspan> Python · Laravel · Vue · Flutter<tspan class="cur" fill="#FF4D4D">&#160;▍</tspan></text>
     </g>
 
     <!-- ornamento de código -->
@@ -61,8 +61,8 @@
       <rect width="250" height="150" rx="14" fill="#0D1117" fill-opacity="0.75" stroke="#FFFFFF" stroke-opacity="0.12"/>
       <circle cx="20" cy="20" r="5" fill="#FF5F56"/><circle cx="38" cy="20" r="5" fill="#FFBD2E"/><circle cx="56" cy="20" r="5" fill="#27C93F"/>
       <text x="20" y="62"><tspan fill="#FF7B72">const</tspan> <tspan fill="#79C0FF">dev</tspan> <tspan fill="#C9D1D9">= {</tspan></text>
-      <text x="38" y="88"><tspan fill="#00F0FF">ensinar</tspan><tspan fill="#C9D1D9">:</tspan> <tspan fill="#A5D6FF">true</tspan><tspan fill="#C9D1D9">,</tspan></text>
-      <text x="38" y="114"><tspan fill="#FF00E5">aprender</tspan><tspan fill="#C9D1D9">:</tspan> <tspan fill="#A5D6FF">sempre</tspan><tspan fill="#C9D1D9">,</tspan></text>
+      <text x="38" y="88"><tspan fill="#FF4D4D">ensinar</tspan><tspan fill="#C9D1D9">:</tspan> <tspan fill="#A5D6FF">true</tspan><tspan fill="#C9D1D9">,</tspan></text>
+      <text x="38" y="114"><tspan fill="#FF8A4C">aprender</tspan><tspan fill="#C9D1D9">:</tspan> <tspan fill="#A5D6FF">sempre</tspan><tspan fill="#C9D1D9">,</tspan></text>
       <text x="20" y="138" fill="#C9D1D9">}</text>
     </g>
   </g>

@@ -44,10 +44,10 @@ def render(login: str, u: dict) -> str:
     cc = u["contributionsCollection"]
     stars = sum(n["stargazerCount"] for n in u["repositories"]["nodes"])
     items = [
-        ("Contribuições", cc["contributionCalendar"]["totalContributions"], "últimos 12 meses", "#00F0FF"),
-        ("Commits", cc["totalCommitContributions"] + cc["restrictedContributionsCount"], "no ano", "#7B2FF7"),
-        ("Pull requests", u["pullRequests"]["totalCount"], "no total", "#FF00E5"),
-        ("Repositórios", u["repositories"]["totalCount"], f"{stars} estrelas · {u['followers']['totalCount']} seguidores", "#3FB950"),
+        ("Contribuições", cc["contributionCalendar"]["totalContributions"], "últimos 12 meses", "#FF4D4D"),
+        ("Commits", cc["totalCommitContributions"] + cc["restrictedContributionsCount"], "no ano", "#E5222B"),
+        ("Pull requests", u["pullRequests"]["totalCount"], "no total", "#A30F1B"),
+        ("Repositórios", u["repositories"]["totalCount"], f"{stars} estrelas · {u['followers']['totalCount']} seguidores", "#FF8A4C"),
     ]
     w, h, pad, gap = 920, 176, 24, 16
     cw = (w - 2 * pad - 3 * gap) / 4

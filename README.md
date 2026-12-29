@@ -2,12 +2,12 @@
 
 <img src="assets/header.svg" width="100%" alt="Guilherme Viana — Full Stack Developer" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=720&height=40&lines=APIs+robustas+%E2%80%A2+Laravel+%26+Python;Interfaces+r%C3%A1pidas+%E2%80%A2+Vue.js;Apps+mobile+%E2%80%A2+Flutter;Ensinar+%2B+aprender+%3D+evoluir" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=FF4D4D&center=true&vCenter=true&width=720&height=40&lines=APIs+robustas+%E2%80%A2+Laravel+%26+Python;Interfaces+r%C3%A1pidas+%E2%80%A2+Vue.js;Apps+mobile+%E2%80%A2+Flutter;Ensinar+%2B+aprender+%3D+evoluir" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://www.linkedin.com/in/guilherme-viana-b6078a190/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://guilherme-devfullstack.com/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7B2FF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=GuilhermeViana20&style=for-the-badge&color=FF00E5&labelColor=0D1117&label=VISITAS" alt="Visitas" />
+  <a href="https://guilherme-devfullstack.com/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-E5222B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=GuilhermeViana20&style=for-the-badge&color=C41E3A&labelColor=0D1117&label=VISITAS" alt="Visitas" />
 </p>
 
 </div>
@@ -70,7 +70,7 @@ Acredito que ensinar é a forma mais rápida de aprender.
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=GuilhermeViana20&locale=pt_BR&background=0D1117&border=FFFFFF1A&ring=FF00E5&fire=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=8B949E&dates=8B949E&card_width=920&border_radius=20" width="100%" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com?user=GuilhermeViana20&locale=pt_BR&background=0D1117&border=FFFFFF1A&ring=C41E3A&fire=FF4D4D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF4D4D&sideLabels=8B949E&dates=8B949E&card_width=920&border_radius=20" width="100%" alt="Sequência de contribuições" />
 
 </div>
 
@@ -84,6 +84,6 @@ Acredito que ensinar é a forma mais rápida de aprender.
   <img src="https://raw.githubusercontent.com/GuilhermeViana20/GuilhermeViana20/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man comendo as contribuições" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:7B2FF7,100:FF00E5&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4D4D,50:E5222B,100:C41E3A&height=100&section=footer" width="100%" alt="" />
 
 </div>
