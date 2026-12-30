@@ -11,14 +11,14 @@
       <rect width="206.0" height="128" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
       <rect x="16" y="16" width="26" height="4" rx="2" fill="#FF4D4D"/>
       <text x="16" y="48" class="l">Contribuições</text>
-      <text x="16" y="84" class="v" fill="#FF4D4D">1.158</text>
+      <text x="16" y="84" class="v" fill="#FF4D4D">1.220</text>
       <text x="16" y="104" class="s">últimos 12 meses</text>
     </g>
     <g transform="translate(246.0 24)">
       <rect width="206.0" height="128" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
       <rect x="16" y="16" width="26" height="4" rx="2" fill="#E5222B"/>
       <text x="16" y="48" class="l">Commits</text>
-      <text x="16" y="84" class="v" fill="#E5222B">1.146</text>
+      <text x="16" y="84" class="v" fill="#E5222B">1.208</text>
       <text x="16" y="104" class="s">no ano</text>
     </g>
     <g transform="translate(468.0 24)">
